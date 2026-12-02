@@ -49,6 +49,12 @@ jobs:
           registry: quay.io
           username: ${{ secrets.QUAY_IO_USERNAME }}
           password: ${{ secrets.QUAY_IO_PASSWORD }}
+      - name: Login to GHCR
+        uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
       - name: Docker build
         uses: docker/build-push-action@v7
         with:
@@ -59,3 +65,4 @@ jobs:
             quay.io/appuio/oc:v${{ matrix.oc }}-${{ github.run_number }}.${{ github.run_attempt }}
             quay.io/appuio/oc:v${{ matrix.oc }}
             docker.io/appuio/oc:v${{ matrix.oc }}
+            ghcr.io/appuio/oc:v${{ matrix.oc }}
