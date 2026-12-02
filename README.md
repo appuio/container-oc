@@ -15,7 +15,7 @@ Also ships the binaries for `helm`, `kustomize`, `kubeval`, `sops`, `yq` and Pyt
 
 ## Container Images
 
-The built images are available from [Docker Hub][hub], [Red Hat Quay.io][quay] and [Github Container Registry][ghcr]
+The built images are available from [Docker Hub][hub], [Red Hat Quay.io][quay], and [Github Container Registry][ghcr].
 
 - `docker.io/appuio/oc:v4.22`
 - `ghcr.io/appuio/oc:v4.22`
