@@ -10,6 +10,9 @@ on:
 
 jobs:
   image:
+    permissions:
+      contents: read
+      packages: write
     runs-on: ubuntu-latest
     # NOTE(sg): We set continue-on-error=true so that one failing version
     # doesn't cancel all other builds. We've observed that builds can get
