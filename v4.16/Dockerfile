@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9-minimal:9.9-1796160797
+FROM registry.access.redhat.com/ubi9-minimal:9.9-1796753429
 
 ENV VERSION=latest-4.16 \
     HELM3_VERSION=v4.3.0 \
